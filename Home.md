@@ -7,8 +7,12 @@ Follow these steps to successfully send camera roll snaps as a part of your snap
 2. Access Director Mode
 
 ![alt](https://github.com/Iyi-Fawas234/Snapchat-Sending-Camera-Roll-Snaps-as-Streaks/blob/main/snapchat%20ss%201-mh.jpg)
+
 3. Click on import media, then select your snap.
+
+![alt](https://github.com/Iyi-Fawas234/Snapchat-Sending-Camera-Roll-Snaps-as-Streaks/blob/main/snapchat%20ss%202-mh.jpg)
+
 4. Tap preview
-7. Click send To and choose the recipient from your friends.
+5. Click send To and choose the recipient from your friends.
 
 By following these steps, you'll be able to effectively share your camera roll snaps as streaks on Snapchat. Happy snapping.
