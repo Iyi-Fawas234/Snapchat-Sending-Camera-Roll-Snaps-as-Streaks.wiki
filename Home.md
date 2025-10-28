@@ -6,8 +6,7 @@ Follow these steps to successfully send camera roll snaps as a part of your snap
 1. Launch the Snapchat app on your phone.
 2. Access Director Mode
 
-![alt](snapchat ss 1-mh.jpg)
-
+![alt](https://github.com/Iyi-Fawas234/Snapchat-Sending-Camera-Roll-Snaps-as-Streaks/blob/main/snapchat%20ss%201-mh.jpg)
 3. Click on import media, then select your snap.
 4. Tap preview
 7. Click send To and choose the recipient from your friends.
